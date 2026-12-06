@@ -3,7 +3,7 @@ title: Forty
 subtitle: by HTML5 UP
 email: abimaelezzau@gmail.com
 description: A responsive site template designed by HTML5 Up<br /> and released under the Creative Commons.
-baseurl: "/forty-jekyll-theme" # the subpath of your site, e.g. /blog
+baseurl:
 url: https://EzzauAguilar.github.io # the base hostname & protocol for your site
 author:
 city: Ciudad de México
